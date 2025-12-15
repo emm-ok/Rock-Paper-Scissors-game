@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background:  hsl(0, 0%, 10%);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+
+.header{
+    color: #fff;
+    animation: scale 1s ease-in-out infinite ;
+}
+@keyframes scale {
+    from{
+        transform: scale(1.05);
+    }
+    to{
+        transform: scale(1.55);
+    }
+}
+.container{
+    width: 700px;
+    height: 500px;
+    border: 2px solid #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+.rock-container{
+    border: 2px solid #fff;
+    border-radius: 50%;
+    padding: 1rem;
+    cursor: pointer;
+}
+.rock-img{
+    font-size: 5rem;
+}
+.paper-container{
+    border: 2px solid #fff;
+    border-radius: 50%;
+    padding: 1rem;
+    cursor: pointer;
+}
+.paper-img{
+    font-size: 5rem;
+}
+.scissors-container{
+    border: 2px solid #fff;
+    border-radius: 50%;
+    padding: 1rem;
+    cursor: pointer;
+}
+.scissors-img{
+    font-size: 5rem;
+}
+
+.btnContainer{
+    display: flex;
+    gap: 1rem;
+}
+
+.btnContainer button{
+    padding: 10px 20px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+#result-container{
+    display: flex;
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #fff;
+    padding: 1rem;
+}
+#result{
+    color: blueviolet;
+}
+
+.moves{
+    display: flex;
+    margin-top: 3rem;
+}
+
+.moves h2{
+    font-size: 20px;
+}
+.moves h2 span{
+    font-size: 4rem;
+}
+
+#count{
+    color: #fff;
+    font-size: 2rem;
+}
+
+
